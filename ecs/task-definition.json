@@ -1,0 +1,6 @@
+{"family":"ecs-demo-task","networkMode":"awsvpc","requiresCompatibilities":["FARGATE"],"cpu":"256","memory":"512",
+"executionRoleArn":"arn:aws:iam::<ACCOUNT_ID>:role/ecsTaskExecutionRole",
+"containerDefinitions":[{"name":"ecs-demo","essential":true,
+"image":"<ACCOUNT_ID>.dkr.ecr.ap-south-1.amazonaws.com/ecs-demo:v1",
+"portMappings":[{"containerPort":8000,"protocol":"tcp"}],
+"logConfiguration":{"logDriver":"awslogs","options":{"awslogs-group":"/ecs/ecs-demo-task","awslogs-region":"ap-south-1","awslogs-stream-prefix":"ecs"}}}]}
