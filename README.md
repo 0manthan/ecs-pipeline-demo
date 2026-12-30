@@ -110,6 +110,24 @@ Create a private repository `ecs-demo`. Attach a role with `AmazonEC2ContainerRe
 | No alarm email | Only the CPU alarm existed; the first email was just the confirmation | Confirmed the subscription and added the error alarm |
 | Could not find log groups | The console lists them under **Log Management** | Opened it from there |
 
+## Screenshots
+
+### GitHub Actions run
+![Successful pipeline run](screenshots/actions.png)
+
+### ECR repository
+![ECR repository](screenshots/ecr.png)
+
+### ECS service
+![Running ECS task](screenshots/ecs.png)
+
+### CloudWatch logs
+![Log stream](screenshots/logs.png)
+
+### Alarm and email
+![Alarm in alarm state](screenshots/alarm.png)
+![Alarm email](screenshots/email.png)
+
 ## Cleanup
 
 Delete the ECS service and cluster, EC2 instance, ECR repository, alarms, log group, SNS topic, IAM roles and OIDC provider, and the project security groups.
