@@ -113,20 +113,20 @@ Create a private repository `ecs-demo`. Attach a role with `AmazonEC2ContainerRe
 ## Screenshots
 
 ### GitHub Actions run
-![Successful pipeline run](screenshots/actions.png)
+![Successful pipeline run](Screenshots/actions.png)
 
 ### ECR repository
-![ECR repository](screenshots/ecr.png)
+![ECR repository](Screenshots/ecr.png)
 
 ### ECS service
-![Running ECS task](screenshots/ecs.png)
+![Running ECS task](Screenshots/ecs.png)
 
 ### CloudWatch logs
-![Log stream](screenshots/logs.png)
+![Log stream](Screenshots/logs.png)
 
 ### Alarm and email
-![Alarm in alarm state](screenshots/alarm.png)
-![Alarm email](screenshots/email.png)
+![Alarm in alarm state](Screenshots/alarm.png)
+![Alarm email](Screenshots/email.png)
 
 ## Cleanup
 
